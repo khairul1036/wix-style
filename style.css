@@ -25,3 +25,7 @@
     background: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTk2Yzc2NWYzOG1pN3M2bDkwMjE5b2Fmc3dncXc2aTRkeGtxYmFoMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TpsuCxwsNH8gatbpR5/giphy.gif")
         center/contain no-repeat !important;
 }
+
+.wixui-rich-text__text {
+    color: blue !important;
+}
