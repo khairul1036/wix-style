@@ -1,3 +1,7 @@
 #bgMedia_comp-m6divs7t3 { 
   display: none !important;
 }
+
+.wixui-rich-text__text {
+  color: red !important;
+}
